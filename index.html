@@ -40,6 +40,7 @@ p{margin:0}a{color:inherit}
 .how ol{margin:24px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:22px}
 .how b{display:block;font:800 25px/1.15 Alegreya,serif;margin-bottom:4px}
 footer{background:var(--deep);color:#fff}
+.ph{display:block;width:max-content;margin:24px 0 0 auto;padding:10px 16px;font-size:16px;text-decoration:none;opacity:.55}
 dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:24px;margin:28px 0 32px}
 dt{opacity:.8}dd{margin:0;font-size:23px;font-weight:700;overflow-wrap:anywhere}dd a{display:inline-block;padding:7px 0}
 #list .other{grid-column:1/-1}#list .other .btn{align-self:start}
@@ -81,32 +82,32 @@ body.has{padding-bottom:78px}
     <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/gulder.alemi001/" target="_blank" rel="noopener">@gulder.alemi001</a></dd></div>
     <div><dt>TikTok</dt><dd><a href="https://www.tiktok.com/@gulder.alemi001" target="_blank" rel="noopener">@gulder.alemi001</a></dd></div>
   </dl>
-  <a class="btn" id="wa" target="_blank" rel="noopener">WhatsApp-қа жазу</a></div></footer>
+  <a class="btn" id="wa" target="_blank" rel="noopener">WhatsApp-қа жазу</a><a class="ph" href="foto.html" title="Фото авторлары" aria-label="Фото авторлары">•</a></div></footer>
 <div id="bar" role="status" hidden><div class="in"><b id="sum"></b><a class="btn" id="send" target="_blank" rel="noopener">WhatsApp-қа жіберу</a></div></div>
 <script>{
 // ==== Гүлдер тізімі: name - аты, img - сурет файлы, price - бағасы (міндетті емес) ====
 const PHONE='77766646919';
 const FLOWERS=[
-  {name:'Петуния',img:'img/petunia.jpg?v=2'},
-  {name:'Хризантема',img:'img/chrysanthemum.jpg?v=2'},
-  {name:'Хризантема мультифлора (шар тәрізді)',img:'img/multiflora.jpg?v=2'},
-  {name:'Калибрахоа',img:'img/calibrachoa.jpg?v=2'},
-  {name:'Сурфиния',img:'img/surfinia.jpg?v=2'},
-  {name:'Пеларгония (герань)',img:'img/pelargonium.jpg?v=2'},
-  {name:'Бегония',img:'img/begonia.jpg?v=2'},
-  {name:'Вербена',img:'img/verbena.jpg?v=2'},
-  {name:'Лобелия',img:'img/lobelia.jpg?v=2'},
-  {name:'Бакопа',img:'img/bacopa.jpg?v=2'},
-  {name:'Фуксия',img:'img/fuchsia.jpg?v=2'},
-  {name:'Колеус',img:'img/coleus.jpg?v=2'},
-  {name:'Бальзамин',img:'img/balsam.jpg?v=2'},
-  {name:'Гортензия',img:'img/hydrangea.jpg?v=2'},
-  {name:'Газания',img:'img/gazania.jpg?v=2'},
-  {name:'Остеоспермум',img:'img/osteospermum.jpg?v=2'},
-  {name:'Дихондра',img:'img/dichondra.jpg?v=2'},
-  {name:'Алиссум',img:'img/alyssum.jpg?v=2'},
-  {name:'Виола',img:'img/viola.jpg?v=2'},
-  {name:'Гвоздика',img:'img/dianthus.jpg?v=2'},
+  {name:'Петуния',img:'img/petunia.jpg?v=3'},
+  {name:'Хризантема',img:'img/chrysanthemum.jpg?v=3'},
+  {name:'Хризантема мультифлора (шар тәрізді)',img:'img/multiflora.jpg?v=3'},
+  {name:'Калибрахоа',img:'img/calibrachoa.jpg?v=3'},
+  {name:'Сурфиния',img:'img/surfinia.jpg?v=3'},
+  {name:'Пеларгония (герань)',img:'img/pelargonium.jpg?v=3'},
+  {name:'Бегония',img:'img/begonia.jpg?v=3'},
+  {name:'Вербена',img:'img/verbena.jpg?v=3'},
+  {name:'Лобелия',img:'img/lobelia.jpg?v=3'},
+  {name:'Бакопа',img:'img/bacopa.jpg?v=3'},
+  {name:'Фуксия',img:'img/fuchsia.jpg?v=3'},
+  {name:'Колеус',img:'img/coleus.jpg?v=3'},
+  {name:'Бальзамин',img:'img/balsam.jpg?v=3'},
+  {name:'Гортензия',img:'img/hydrangea.jpg?v=3'},
+  {name:'Газания',img:'img/gazania.jpg?v=3'},
+  {name:'Остеоспермум',img:'img/osteospermum.jpg?v=3'},
+  {name:'Дихондра',img:'img/dichondra.jpg?v=3'},
+  {name:'Алиссум',img:'img/alyssum.jpg?v=3'},
+  {name:'Виола',img:'img/viola.jpg?v=3'},
+  {name:'Гвоздика',img:'img/dianthus.jpg?v=3'},
 ];
 const wa=t=>`https://wa.me/${PHONE}?text=${encodeURIComponent(t)}`;
 const ring=(n,r,w,c,o=0)=>Array.from({length:n},(_,i)=>`<path d="M0 0C${-w} ${-r*.45} ${-w} ${-r} 0 ${-r}C${w} ${-r} ${w} ${-r*.45} 0 0Z" fill="${c}" transform="rotate(${i*360/n+o})"/>`).join('');
